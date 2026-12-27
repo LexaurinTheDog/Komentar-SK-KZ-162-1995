@@ -72,6 +72,13 @@ Odseky 8 až 11 vymedzujú katastrálne územie, katastrálny operát, katastrá
 
 Príklad: Ak vlastník časť svojej záhrady premení na ornú pôdu, vzniká hranica druhov pozemkov a v katastri budú evidované dva pozemky (dve parcely), hoci vlastnícka hranica sa nezmenila.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžr/28/2016](https://obcan.justice.sk/content/public/item/d49d876f-7858-4472-a819-d718eb364115) — 19. 10. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžr-28-2016.md)
+  > „Navyše k prejednávanej veci musí Najvyšší súd dodať, že je nepochybné, že pozemok je vecou, a preto je aj predmetom právnych vzťahov. Ako taký je ho nutné zaradiť medzi individuálne veci, tzn. s nezastupiteľným charakterom. Geometrický plán nepochybne predstavuje v zmysle definičných ustanovení zákona č. 162/1995 Z. z. nástroj na individuálnu konkretizáciu pozemku na zemskom povrchu.“
+- *NS SR* [1Sžr/42/2014](https://obcan.justice.sk/content/public/item/bab8796a-4cee-4fb2-bc5a-dda42ff0325f) — 13. 1. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-42-2014.md)
+  > „Čo je geometrickým určením nehnuteľnosti, to vymedzuje ustanovenie § 3 ods. 4 zák. č. 162/1995 Z.z., pričom predchádzajúci odsek 3 pre umiestnenie nehnuteľnosti v teréne (polohové určenie) s vymedzením jej tvaru (geometrické určenie) využíva parcelu, ako tomu zodpovedajúce zobrazenie pozemku v katastrálnej mape.“
+
 ### § 3a — Iná oprávnená osoba
 
 **Znenie predpisu:**

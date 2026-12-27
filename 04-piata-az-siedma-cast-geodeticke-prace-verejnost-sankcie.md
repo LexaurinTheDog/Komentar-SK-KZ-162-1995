@@ -254,6 +254,16 @@ Aj záväzné údaje sú záväzné len „ak sa nepreukáže opak“ – ani z�
 
 Pre prax z toho vyplýva, že zápis v katastri chráni toho, kto sa naň odvoláva, procesne (rozložením dôkazného bremena), ale sám osebe nezakladá právo, ak zápis nezodpovedá skutočnému právnemu stavu – výnimkou sú vklady, pri ktorých zápis právo konštituuje (§ 5 ods. 1, § 28 ods. 2).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/75/2024](https://obcan.justice.sk/content/public/item/73f6af2f-4dba-484c-aa47-5704593d68b4) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2024.md)
+  > „Ustanoveniu § 70 ods. 1 zákona č. 162/1995 Z. z. o katastri nehnuteľností a o zápise vlastníckych a iných práv k nehnuteľnostiam (katastrálny zákon), ktoré upravuje hodnovernosť údajov katastra, nezodpovedá výklad, podľa ktorého už len sama evidencia vlastníctva nehnuteľnosti v katastri nehnuteľnosti zakladá dobrú vieru evidovaného vlastníka v to, že je vlastník“
+  >
+  > „Materiálna publicita údajov katastra nehnuteľnosti je vyvrátiteľná a podmienená tým, či sa v konkrétnom prípade nepreukáže nesúlad údajov katastra so skutočným stavom. S touto okolnosťou musí byť opatrný nadobúdateľ uzrozumený, preto iba viera nadobúdateľa v správnosť údajov v katastri nestačí na prelomenie zásady nemo plus iuris. De lege lata vychádza náš právny poriadok z predpokladu, že ak zákon neustanoví inak, nemôže previesť na iného vlastnícke právo, ktorým sám nemôže disponovať (sp. zn. I. ÚS 510/2016).“
+- *NS SR* [4Cdo/86/2023](https://obcan.justice.sk/content/public/item/a27e0448-b599-4606-bcbc-cba0dc73a962) — 26. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-86-2023.md)
+  > „Veľký senát napokon dospel k záveru, že dobrá viera nadobúdateľa nehnuteľnosti v správnosť zapísaného údaja v katastri nehnuteľností o jej (predchádzajúcom) vlastníkovi nepostačuje pre záver súdu o tom, že mohol nadobudnúť vlastnícke právo (a pre poskytnutie ochrany tomuto právu), ak sa preukáže, že táto zapísaná osoba v skutočnosti v čase uzavretia kúpnej zmluvy nebola vlastníkom prevádzanej nehnuteľnosti, napríklad z dôvodu, že predchádzajúca zmluva o prevode nehnuteľnosti predstavovala absolútne neplatný právny úkon.“
+  *Poznámka:* Ide o zhrnutie záverov veľkého senátu NS SR (R 56/2021).
+
 ### § 71 — Používanie záväzných údajov katastra
 
 **Znenie predpisu:**
@@ -271,6 +281,11 @@ Odsek 2 ustanovuje, že záväzné údaje slúžia ako podklad na písomné vyho
 Odsek 3 stanovuje zákaz používať údaje, ktorých hodnovernosť bola vyvrátená. Vyvrátenie môže vyplynúť napríklad zo súdneho rozhodnutia, z konania o oprave chyby (§ 59) alebo z výsledku prešetrovania (§ 57). Do odstránenia nesúladu ide o upozornenie pre všetkých používateľov, že takýto údaj nemôžu prevziať.
 
 Príklad: Daňový správca vyrubuje daň z pozemkov podľa výmery a druhu pozemku zapísaných v katastri. Ak však súd právoplatne určí, že časť pozemku patrí susedovi, údaj o výmere v pôvodnom rozsahu sa už nemôže použiť, hoci kataster ešte nebol aktualizovaný.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sfk/31/2021](https://obcan.justice.sk/content/public/item/58745cbd-ebb7-42a3-8054-bf8f3535cd2e) — 17. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-31-2021.md)
+  > „Kto je vlastníkom bytu v zásade vyplýva z katastra nehnuteľností. V zmysle materiálnej publicity katastra nehnuteľností [zásada hodnovernosti a záväznosti upravená v § 70 a 71 zákona č. 162/1995 Z. z. o katastri nehnuteľní a zápise vlastníckych a iných práv k nehnuteľnostiam (katastrálny zákon)] údaje o vlastníckom práve uvedené v katastri nehnuteľností sú hodnoverné a záväzné, ak sa nepreukáže opak. Preto údaj o vlastníckom práve k bytu, zapísaný v katastri nehnuteľností je aj pre orgány verejnej správy záväzný, pokiaľ sa nepreukáže hodnoverných spôsobom inak.“
 
 #### SIEDMA ČASŤ — POPLATKY, TROVY A SANKCIE
 

@@ -32,6 +32,13 @@ Odsek 3 vylučuje použitie správneho poriadku na vykonanie záznamu. Záznam t
 
 Príklad: Ak súd rozhodne o zriadení vecného bremena práva prechodu cez susedný pozemok, vecné bremeno vzniká právoplatnosťou rozsudku a do katastra sa zapíše záznamom na základe tohto rozsudku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžrk/6/2019](https://obcan.justice.sk/content/public/item/1638c7db-0da9-4265-9847-57bbc74d62fb) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžrk-6-2019.md)
+  > „Kasačný súd zdôrazňuje, že aplikácia správneho poriadku je v katastrálnom konaní postupom podľa § 34 a nasl. zákona č. 162/1995 Z.z. (záznam) vylúčená … Uvedená skutočnosť však „nezbavuje“ správny orgán povinnosti aplikovať základné pravidlá konania upravené v § 3 zákona č. 71/1967 Zb, zásadu materiálnej pravdy (§ 3 ods. 5 zákona č. 71/1967 zb.) a tým povinnosť správnych orgánov spoľahlivo zistiť stav veci, zásadu konať v úzkej súčinnosti s účastníkmi, zúčastnenými osobami a inými osobami, ktorých sa konanie týka a dať im vždy príležitosť, aby mohli svoje práva a záujmy účinne obhajovať, najmä vyjadriť sa k podkladu rozhodnutia, uplatniť svoje námietky (§ 3 ods. 2 zákona č. 71/1967 Zb.).“
+- *NS SR* [1Sžr/102/2012](https://obcan.justice.sk/content/public/item/bec07fc5-a04b-485b-ae12-65e1e8a90939) — 16. 7. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-102-2012.md)
+  > „V súvislosti s uvedeným Najvyšší súd dáva do pozornosti, že postup katastrálneho orgánu spočívajúcom vo vykonaní záznamu podľa § 34 zák. č. 162/1995 Z.z. viaže zákonodarca na splnenie striktných podmienok, pričom opúšťa vkladovú kombináciu založenú na dvoch fázach nadobúdania, t.j. titulus aquirendi a modus aquirendi.“
+
 ### § 35
 
 **Znenie predpisu:**
@@ -52,6 +59,14 @@ Odsek 2 určuje prílohy. Základnou je verejná listina alebo iná listina, kto
 
 Prílohy musia spĺňať požiadavky na spôsobilosť listín podľa § 42 ods. 1 a 2; ich posúdenie upravuje § 36. Na rozdiel od vkladového konania sa nevyžadujú dve vyhotovenia ani úradne osvedčené podpisy podľa § 42 ods. 3, keďže tie sa vzťahujú na zmluvy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžrk/6/2019](https://obcan.justice.sk/content/public/item/1638c7db-0da9-4265-9847-57bbc74d62fb) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžrk-6-2019.md)
+  > „Z uvedených ustanovení vyplýva povinnosť žalovaného hodnotiť predložené verejné listiny alebo iné listiny z hľadiska ich obsahu, v danom prípade GP, teda či potvrdzuje v danom prípade právo k nehnuteľnosti (§ 35 ods. 2 zákona č. 162/1995 Z.z.) v posudzovanej veci a či zúčastnená osoba ŽSR z predloženej listiny preukazuje jej právo na zápis vecného bremena na pozemku žalobcu v súlade s § 4 ods. 4 vo väzbe na § 4 ods. 2, 3 zákona č. 513/2009 Z.z.“
+- *NS SR* [10Sžr/174/2013](https://obcan.justice.sk/content/public/item/c0a7f905-91ce-477f-90c3-681fefe976f1) — 24. 9. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžr-174-2013.md)
+  > „Pivnica ako taká nie je predmetom evidovania v katastri nehnuteľností a preto na ňu nedopadá znenie § 133 ods. 2 OZ. Vlastníctvo k pivnici sa teda nadobúda už momentom uzavretia zmluvy. Nakoľko však právnym následkom takejto zmluvy je aj zmena výšky podielov na spoločných častiach u oboch zmluvných strán a k takejto zmene dochádza zo zákona, zapíše sa táto zmena do katastra nehnuteľností záznamom v zmysle § 34 ods. 1 zákona č. 162/1995 Z. z. Podkladom pre vykonanie takéhoto záznamu (záznamovými listinami) bude návrh na vykonanie záznamu, prílohou ktorého bude zmluva o prevode vlastníctva pivnice (§ 35 ods.2 zákona č. 162/1995 Z. z.). Z návrhu musí byť pritom zrejmé, u ktorých vlastníkov bytov a v akom rozsahu (prípadne na základe akého výpočtu) sa má zmeniť ich výška podielu na spoločných častiach.“
+  *Poznámka:* Rozhodol Najvyšší súd SR ako odvolací súd.
+
 ### § 36
 
 **Znenie predpisu:**
@@ -65,6 +80,13 @@ Ustanovenie § 36 vymedzuje rozsah preskúmania listín v konaní o zázname. Po
 Podľa odseku 2 okresný úrad vykoná záznam, ak je listina spôsobilá. Ak spôsobilá nie je, postupuje podľa § 42 ods. 5 – listinu vráti vyhotoviteľovi alebo tomu, kto podal návrh, a určí lehotu na opravu. Okresný úrad sám obsah listiny neopravuje; opravu iniciuje u pôvodcu (porov. § 20 ods. 1 písm. a) a § 21 ods. 3).
 
 Formálny prieskum má však hranice vyplývajúce z § 36a: ak listina nevychádza z údajov katastra a vlastnícke právo je už zapísané v prospech inej osoby, záznam sa nevykoná. Záznam vykonaný v rozpore s § 36 ods. 2 možno opraviť v konaní o oprave chyby, ak od zápisu nedošlo k zmene vlastníckeho práva (§ 59 ods. 2 písm. d)).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžrk/6/2019](https://obcan.justice.sk/content/public/item/1638c7db-0da9-4265-9847-57bbc74d62fb) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžrk-6-2019.md)
+  > „Rozsah kompetencie žalovaného pre posúdenie predložených verejných listín alebo iných listín, na základe ktorých osoba žiada o zápis vecného bremena záznamom do katastra nehnuteľností vyplýva z úpravy § 36 vo väzbe na § 35 ods. 2 zákona č. 162/1995 Z.z.“
+  >
+  > „Verejná listina je listina, na ktorej je odtlačok pečiatky slovenského orgánu/úradu alebo úradnej osoby a podpis úradnej osoby. Verejnou listinou je nielen listina, ktorú vyhotovil slovenský orgán, ale aj listina, ktorú takýto orgán len potvrdil. Rozhodujúce je, či na písomnosti je odtlačok úradnej pečiatky alebo podpis úradnej osoby.“
 
 ### § 36a
 
@@ -118,6 +140,14 @@ Okruh adresátov nie je obmedzený na navrhovateľa – ide o všetky osoby, kto
 
 Ustanovenie § 38 vymedzuje funkciu poznámky. Poznámka buď vyjadruje skutočnosti, ktoré obmedzujú oprávnenie vlastníka nakladať s nehnuteľnosťou (napr. začatie exekúcie či vyhlásenie konkurzu, § 6 ods. 1 písm. f)), alebo len informuje o nehnuteľnosti či práve k nej (napr. o začatom súdnom konaní, § 36a ods. 4). Poznámka nemá vplyv na vznik, zmenu ani zánik práv (§ 5 ods. 3); jej význam spočíva v publicite – tretie osoby sa nemôžu odvolávať na neznalosť zapísanej skutočnosti. Zapisuje sa do časti B listu vlastníctva (§ 8 ods. 1 písm. b) bod 2).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/62/2012](https://obcan.justice.sk/content/public/item/1ffb938f-e917-48bc-a584-8faa53286907) — 14. 5. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-62-2012.md)
+  > „Predovšetkým Najvyšší súd musí konštatovať, že existencia poznámky s predbežnými účinkami (§ 5 ods. 3 zák. č. 162/1995 Z.z.) pri údajoch katastrálneho operátu bráni v zmysle § 38 zák. č. 162/1995 Z.z. v ich zmene dovtedy, pokiaľ účinky poznámky nezaniknú.“
+  >
+  > „Opačný postup pri výklade účinkov poznámky by viedol k nepochopeniu úmyslu zákonodarcu.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia katastrálneho zákona účinného v čase rozhodovania (2013), ktoré pracovalo s poznámkou s predbežnými účinkami.
+
 ### § 39
 
 **Znenie predpisu:**
@@ -137,6 +167,12 @@ Odsek 3 upravuje zrušenie poznámky: okresný úrad ju zruší bez návrhu aleb
 Poznámka zapísaná v rozpore s § 39 môže byť predmetom opravy chyby (§ 59 ods. 2 písm. d)); oprava znenia poznámky, ktoré je v rozpore s listinou, sa vykonáva mimo správneho poriadku (§ 59 ods. 5 písm. c)).
 
 Príklad: Žalobca v spore o určenie vlastníckeho práva k domu navrhne zápis poznámky o začatom súdnom konaní; potenciálny kupujúci domu tak z listu vlastníctva zistí, že vlastníctvo predávajúceho je sporné.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/62/2012](https://obcan.justice.sk/content/public/item/1ffb938f-e917-48bc-a584-8faa53286907) — 14. 5. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-62-2012.md)
+  > „V zmysle § 39 ods. 3 zák. č. 162/1995 Z.z. k zániku poznámky môže dôjsť predovšetkým na základe verejnej listiny doručenej do dispozície katastrálneho orgánu. Preto sa Najvyšší súd nemôže stotožniť s argumentáciou krajského súdu, že postačujúcim podnetom na zánik poznámky je iba informácia o zániku nariadeného predbežného opatrenia súdom.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 39 ods. 3 účinného v čase rozhodovania (2013); aktuálne znenie viaže zrušenie poznámky na preukázanie, že pominuli dôvody jej zápisu.
 
 ### § 40
 
@@ -165,6 +201,16 @@ Odsek 2 zakotvuje zásadu priority: práva k tej istej nehnuteľnosti sa zapisuj
 Poradie doručenia sa navonok prejavuje plombou, ktorá sa vyznačuje v poradí doručenia návrhov (§ 44 ods. 2), a evidenciou doručených návrhov na vklad, do ktorej môže nahliadnuť každý (§ 28 ods. 6).
 
 Príklad: Vlastník podpíše kúpne zmluvy o tom istom pozemku s dvoma kupujúcimi. Návrh prvého kupujúceho bol doručený o 9.15, druhého o 10.30. Okresný úrad bude najprv konať o návrhu doručenom skôr; ak bude vklad povolený, druhému návrhu už nebude možné vyhovieť, pretože predávajúci prestal byť oprávnený s pozemkom nakladať.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžrk/6/2019](https://obcan.justice.sk/content/public/item/a1ea4076-0ae9-46ce-84d0-e973fb455519) — 2. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžrk-6-2019.md)
+  > „Poznámka je podľa § 5 ods. 3 úkon okresného úradu, ktorý je určený na vyznačenie skutočností alebo vzťahu nehnuteľnosti alebo k osobe a ktorý nemá vplyv na vznik, zmenu ani na zánik práv k nehnuteľnostiam, teda má len deklaratórny charakter.“
+  >
+  > „Keďže pri poznámke nejde o zápis práva k nehnuteľnostiam, uplatnenie zásady priority podľa § 41 ods. 2 zákona č. 162/1995 Z.z. vo vzťahu medzi zápisom poznámky a vkladom zmluvného záložného práva k nehnuteľnostiam na základe návrhu žalobcu potom stráca význam.“
+- *NS SR* [7Sžr/18/2016](https://obcan.justice.sk/content/public/item/5ecef615-39fa-4426-ad24-f718afa3bcca) — 23. 11. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžr-18-2016.md)
+  > „Zákon č. 162/1995 Z.z. zápis práv k nehnuteľnostiam označuje vklad, záznam a poznámku a súčasne stanoví, že práva k nehnuteľnostiam sa do katastra nehnuteľností zapisujú vkladom, záznamom. Na postup zápisov k týmto právam sa aplikuje zásada priority upravená v § 41 ods. 2 zákona č. 162/1995 Z.z … Podľa názoru odvolacieho súdu v prejednávanej veci bolo v súlade so zásadou priority postupované, keď prioritne rozhodoval vo vzťahu k rovnakým nehnuteľnostiam správny orgán o návrhu na vklad, ktorý bol doručený skôr než návrh na vykonanie záznamu právoplatného rozhodnutia o zriadení daňového záložného práva.“
+  *Poznámka:* Odvolacím súdom je tu Najvyšší súd SR.
 
 ### § 42 — Spôsobilosť zmlúv, verejných listín a iných listín na zápis do katastra
 
@@ -201,6 +247,11 @@ Odsek 4 upravuje opravu zmluvy po podaní návrhu na vklad: chyby v písaní, po
 Odsek 6 rieši rozpory s referenčnými registrami: rozdiel medzi údajmi v listine a v referenčnom registri nebráni zápisu; ak nie je pochybnosť o totožnosti osoby, zapíšu sa údaje podľa referenčného registra. Takto zapísané údaje nie sú chybou v zmysle § 59 ods. 2 písm. a).
 
 Príklad: Kúpna zmluva o byte neuvádza číslo vchodu ani podiel na pozemku pod domom. Ide o nedostatok náležitostí podľa odseku 2 písm. c); okresný úrad vyzve na odstránenie nedostatku a konanie preruší (§ 31a písm. c)).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžr/35/2016](https://obcan.justice.sk/content/public/item/d353172b-7032-4fb6-a626-dcfb978d2d51) — 21. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžr-35-2016.md)
+  > „Okresný úrad má právomoc skúmať predložené verejné listiny alebo iné listiny, na základe ktorých už vzniklo, zmenilo sa alebo zaniklo právo k nehnuteľnosti len z formálneho hľadiska, t.j. len ak ide o chyby v písaní, počítaní a iné zrejmé nesprávnosti a z hľadiska náležitosti podľa § 42 zákona č. 162/1995 Z.z. … Ak listina predložená na vykonanie záznamu nevychádza z údajov katastra, nemožno ju v záujme zachovania materiálnej publicity katastra a ochrany zapísaného vlastníka do katastra zapísať.“
 
 ### § 43 — Lehoty na vykonanie zápisu
 
@@ -459,6 +510,14 @@ Odsek 3 vyžaduje pri oprave viacnásobného vlastníctva úradne osvedčené po
 Odsek 5 vymedzuje opravy, na ktoré sa nevzťahuje správny poriadok – údaje mimo listu vlastníctva, identifikačné údaje osôb a titul nadobudnutia, znenie poznámky v rozpore s listinou, výmera a hranica parcely registra „E“ a hranica parcely registra „C“ (mimo písm. f)). O týchto opravách sa vyhotovuje protokol (odsek 8); účastníkom je vlastník alebo iná oprávnená osoba (odsek 7). Opravu podľa odseku 5 písm. d) možno vykonať aj v inom katastrálnom konaní na základe zápisu geometrického plánu (odsek 6), vtedy sa protokol nevyhotovuje.
 
 Príklad: Na liste vlastníctva je zapísaný spoluvlastnícky podiel 1/3, hoci kúpna zmluva, na základe ktorej bol vklad povolený, znie na 1/2. Ide o rozpor s listinou podľa odseku 2 písm. a); keďže sa netýka identifikačných údajov ani titulu nadobudnutia, okresný úrad rozhodne o oprave chyby v správnom konaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžr/35/2016](https://obcan.justice.sk/content/public/item/d353172b-7032-4fb6-a626-dcfb978d2d51) — 21. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžr-35-2016.md)
+  > „Najvyšší súd poukazuje aj na rozsudok Najvyššieho súdu SR sp. zn. 1Sžo/80/2007 zo dňa 26.02.2008, v zmysle ktorého predmetom opravy chyby v katastrálnom operáte nemôže byť riešenie vlastníckych sporov.“
+  >
+  > „Okresný úrad si nemohol sám urobiť úsudok o otázkach oprávnenia nakladania s majetkom. Spor o vlastnícke právo je oprávnený riešiť len súd v civilnom sporovom konaní. Vyhovením návrhu žalobkyne by došlo k zmene vlastníckych oprávnení, čo však nemožno vykonať prostredníctvom konania podľa § 59 zákona č. 162/1995 Z.z.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 59; v aktuálnom znení sú prípady opravy chyby vymedzené v § 59 ods. 2 a rozhodovanie o oprave v § 59a.
 
 ### § 59a
 

@@ -1,0 +1,29 @@
+# Judikatúra citovaná v komentári (KZ-162-1995)
+
+Tento priečinok obsahuje rozhodnutia citované v komentári — 17 rozhodnutí, 22 citácií pri 15 z 90 komentovaných ustanovení.
+
+**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+
+| Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
+|---|---|---|---|---|---|
+| NS SR | [10Sžr/174/2013](NS-SR-10Sžr-174-2013.md) | 24. 9. 2014 | rozsudok | § 35 | [NS-SR-10Sžr-174-2013.md](NS-SR-10Sžr-174-2013.md) |
+| NS SR | [10Sžrk/21/2018](NS-SR-10Sžrk-21-2018.md) | 28. 2. 2019 | rozsudok | § 22 | [NS-SR-10Sžrk-21-2018.md](NS-SR-10Sžrk-21-2018.md) |
+| NS SR | [1Sžr/1/2017](NS-SR-1Sžr-1-2017.md) | 16. 1. 2018 | uznesenie | § 30 | [NS-SR-1Sžr-1-2017.md](NS-SR-1Sžr-1-2017.md) |
+| NS SR | [1Sžr/102/2012](NS-SR-1Sžr-102-2012.md) | 16. 7. 2013 | rozsudok | § 34 | [NS-SR-1Sžr-102-2012.md](NS-SR-1Sžr-102-2012.md) |
+| NS SR | [1Sžr/42/2014](NS-SR-1Sžr-42-2014.md) | 13. 1. 2015 | rozsudok | § 3 | [NS-SR-1Sžr-42-2014.md](NS-SR-1Sžr-42-2014.md) |
+| NS SR | [1Sžr/46/2012](NS-SR-1Sžr-46-2012.md) | 19. 2. 2013 | rozsudok | § 30 | [NS-SR-1Sžr-46-2012.md](NS-SR-1Sžr-46-2012.md) |
+| NS SR | [1Sžr/62/2012](NS-SR-1Sžr-62-2012.md) | 14. 5. 2013 | rozsudok | § 39; § 38 | [NS-SR-1Sžr-62-2012.md](NS-SR-1Sžr-62-2012.md) |
+| NS SR | [1Sžr/64/2012](NS-SR-1Sžr-64-2012.md) | 14. 5. 2013 | rozsudok | § 22 | [NS-SR-1Sžr-64-2012.md](NS-SR-1Sžr-64-2012.md) |
+| NS SR | [3Sžr/35/2016](NS-SR-3Sžr-35-2016.md) | 21. 6. 2017 | rozsudok | § 59; § 42 | [NS-SR-3Sžr-35-2016.md](NS-SR-3Sžr-35-2016.md) |
+| NS SR | [4Cdo/86/2023](NS-SR-4Cdo-86-2023.md) | 26. 6. 2024 | uznesenie | § 70 | [NS-SR-4Cdo-86-2023.md](NS-SR-4Cdo-86-2023.md) |
+| NS SR | [4Sžrk/6/2019](NS-SR-4Sžrk-6-2019.md) | 2. 6. 2020 | rozsudok | § 31a; § 41 | [NS-SR-4Sžrk-6-2019.md](NS-SR-4Sžrk-6-2019.md) |
+| NS SR | [5Sžr/28/2016](NS-SR-5Sžr-28-2016.md) | 19. 10. 2017 | rozsudok | § 3 | [NS-SR-5Sžr-28-2016.md](NS-SR-5Sžr-28-2016.md) |
+| NS SR | [6Sžrk/6/2019](NS-SR-6Sžrk-6-2019.md) | 18. 6. 2020 | rozsudok | § 34; § 36; § 35 | [NS-SR-6Sžrk-6-2019.md](NS-SR-6Sžrk-6-2019.md) |
+| NS SR | [7Sžr/18/2016](NS-SR-7Sžr-18-2016.md) | 23. 11. 2017 | rozsudok | § 41 | [NS-SR-7Sžr-18-2016.md](NS-SR-7Sžr-18-2016.md) |
+| NS SR | [8Cdo/75/2024](NS-SR-8Cdo-75-2024.md) | 22. 10. 2025 | uznesenie | § 70 | [NS-SR-8Cdo-75-2024.md](NS-SR-8Cdo-75-2024.md) |
+| NSS SR | [1Sfk/31/2021](NSS-SR-1Sfk-31-2021.md) | 17. 2. 2023 | rozsudok | § 71 | [NSS-SR-1Sfk-31-2021.md](NSS-SR-1Sfk-31-2021.md) |
+| NSS SR | [6Svk/1/2023](NSS-SR-6Svk-1-2023.md) | 30. 5. 2024 | rozsudok | § 31 | [NSS-SR-6Svk-1-2023.md](NSS-SR-6Svk-1-2023.md) |
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (43):** § 1, § 4, § 5, § 7, § 8, § 10, § 11, § 15, § 18, § 20, § 23, § 25, § 26, § 27, § 28, § 31b, § 36a, § 43a, § 58, § 59b, § 63, § 64, § 66, § 67a, § 67d, § 72, § 74, § 75, § 76, § 79, § 79a, § 79b, § 79c, § 79d, § 79e, § 79f, § 79g, § 79h, § 79i, § 79j, § 79k, § 81, § 82
+
+Ďalších 32 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.

@@ -28,6 +28,13 @@ Odsek 4 pripúšťa vykonanie katastrálneho konania elektronicky; náležitosti
 
 Príklad: Kúpna zmluva zahŕňa pozemok v Trnave a chatu v okrese Piešťany. Kupujúci podá jeden návrh na vklad na ktorýkoľvek z oboch okresných úradov; ten rozhodne o celom návrhu a druhému úradu zašle vyhotovenie rozhodnutia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžrk/21/2018](https://obcan.justice.sk/content/public/item/8950ddce-b6a7-40a8-a7f9-f301e3e46d9c) — 28. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžrk-21-2018.md)
+  > „Pokiaľ právna úprava obsiahnutá v zákone č. 162/1995 Z.z. explicitne stanovuje náležitosti rozhodnutia, ktorým sa vklad povoľuje (§ 31 ods. 4), potom sa na obsahové náležitosti rozhodnutia o povolení vkladu nevzťahuje právna úprava ustanovená v § 47 správneho poriadku, pretože v katastrálnom konaní sa postupuje podľa ustanovení správneho poriadku len vtedy, ak samotný zákon č. 162/1995 Z.z. alebo iný zákon neobsahuje vlastnú právnu úpravu“
+- *NS SR* [1Sžr/64/2012](https://obcan.justice.sk/content/public/item/07140891-df25-4ed3-9149-7714cb763fed) — 14. 5. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-64-2012.md)
+  > „Predovšetkým Najvyšší súd poukazuje na tú skutočnosť, že katastrálne konania predstavujú v zmysle § 22 ods. 1 zák. č. 162/1995 Z.z. z veľkej časti správne konania, pri ktorých správa katastra podľa osobitného zákona rozhoduje o spore, resp. právnej veci vyplývajúcej z občianskoprávnych vzťahov (najmä vlastnícke a iné vecné práva).“
+
 ### § 23
 
 **Znenie predpisu:**
@@ -220,6 +227,14 @@ Odsek 5 zakotvuje zásadu nedeliteľnosti návrhu: predmetom návrhu musia byť 
 
 Príklad: Zmluva obsahuje kúpu domu a zriadenie vecného bremena doživotného užívania v prospech predávajúceho. Návrh na vklad musí zahŕňať oba právne úkony; ak by kupujúci navrhol len vklad vlastníckeho práva, návrh by nespĺňal požiadavku odseku 5.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/1/2017](https://obcan.justice.sk/content/public/item/f81752d7-3629-4620-a553-5712b6f25350) — 16. 1. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Sžr-1-2017.md)
+  > „Podľa názoru Najvyššieho súdu je s poukazom na § 30 zák. č. 162/1995 Z.z. nesporné, že účastníkom vkladového konania boli všetci účastníci darovacej zmluvy, to znamená ako darca tak i obaja obdarovaní. … Vzhľadom na to, že počas vkladového konania došlo k smrti darcu, tak do jeho práv (i práv účastníka konania) vstupujú jeho právni nástupcovia (dediči), ktorí sa jeho smrťou tiež stávajú účastníkmi vkladového konania.“
+- *NS SR* [1Sžr/46/2012](https://obcan.justice.sk/content/public/item/f9a52561-a366-46d0-a95b-ba502a0da505) — 19. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-46-2012.md)
+  > „V súvislosti s uvedeným Najvyšší súd konštatuje, že zastupovanie na základe plnomocenstva je v katastrálnom konaní o vklade práva k nehnuteľnosti v zmysle § 22 ods. 1 v spojení s § 30 ods. 5 písm. d) zák. č. 162/1995 Z.z. nielen bežné, ale stále žiaduce (a to z rôznych dôvodov), a preto ho nemožno z titulu iba domnelého konfliktu medzi splnomocniteľom a splnomocnencom vylúčiť, hoci by ich kontradiktórne postavenie zmluvných strán takýto záver mohlo naznačovať. Je preto vždy za situácie, kedy vo vkladovom konaní je jedna zmluvná strana splnomocnená na zastupovanie strany druhej, od správy katastra logicky očakávané, aby vyhodnotila, či zistený stav, resp. konanie splnomocnenca nezakladá v zmysle § 22 ods. 2 Občianskeho zákonníka skutočný rozpor so záujmami splnomocniteľa, za účelom predchádzania zneužitia tohto inštitútu splnomocnencom“
+  *Poznámka:* Rozhodnutie odkazuje na § 30 ods. 5 písm. d) v znení účinnom v čase rozhodovania; v aktuálnom znení sú prílohy návrhu na vklad upravené v § 30 ods. 4.
+
 ### § 31
 
 **Znenie predpisu:**
@@ -270,6 +285,14 @@ Odsek 7 upravuje odvolanie proti zamietnutiu vkladu. Rozhodnutie o zamietnutí s
 
 Príklad: Ak zmluvu za predávajúceho podpíše osoba bez plnomocenstva, okresný úrad návrh zamietne pre nedostatok oprávnenia nakladať s nehnuteľnosťou. Ak by išlo o zmluvu autorizovanú advokátom, úrad by tento nedostatok nemusel skúmať; vecné vady zmluvy by bolo potrebné riešiť mimo katastra.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/1/2023](https://obcan.justice.sk/content/public/item/e754e55d-920f-4420-bb48-0eeb8d2f3c4a) — 30. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-1-2023.md)
+  > „V tomto konaní takto úzko špecializovaný správny orgán skúma, či sú splnené procesné, ako aj hmotnoprávne podmienky na povolenie vkladu do katastra nehnuteľností, t. j. či sú splnené procesné, ako aj hmotnoprávne podmienky na vykonanie zápisu vzniku, zmeny alebo zániku vecného práva k nehnuteľnosti do katastra nehnuteľností, ktoré sa do katastra nehnuteľností zapisuje formou vkladu. Výsledkom tohto rozhodovacieho procesného postupu je rozhodnutie orgánu katastra o povolení vkladu, o zastavení konania alebo o zamietnutí vkladu.“
+  >
+  > „Keďže zároveň správny orgán rozhoduje o návrhu na vklad podľa skutkového a právneho stavu ku dňu vydania rozhodnutia o tomto návrhu, potom tak samotná kúpna zmluva musí byť v súlade s katastrálnym operátom ako aj existencia oprávnenia fyzickej osoby alebo právnickej osoby nakladať s nehnuteľnosťou musia byť dané k okamihu rozhodovania orgánu katastra o konkrétnom návrhu na vklad.“
+  *Poznámka:* Pri zmluve vo forme notárskej zápisnice alebo autorizovanej advokátom je rozsah preskúmania obmedzený podľa § 31 ods. 2.
+
 ### § 31a — Prerušenie konania o návrhu na vklad
 
 **Znenie predpisu:**
@@ -299,6 +322,11 @@ Písmeno d) pripúšťa prerušenie na zhodný návrh všetkých účastníkov, 
 Pri písmenách e) a f) prerušenie umožňuje vyčkať, kým obmedzenie pominie; okresný úrad tak nemusí návrh okamžite zamietnuť pre obmedzenie dispozičného práva podľa § 31 ods. 1.
 
 Príklad: Počas vkladového konania súd nariadi predávajúcemu neodkladným opatrením, aby s pozemkom nenakladal. Okresný úrad konanie preruší podľa písm. e) a pokračuje v ňom až po zániku neodkladného opatrenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžrk/6/2019](https://obcan.justice.sk/content/public/item/a1ea4076-0ae9-46ce-84d0-e973fb455519) — 2. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžrk-6-2019.md)
+  > „Kasačný súd v tejto súvislosti uvádza, že uvedená povinnosť žalovaného nevyplýva zo žiadneho zákonného ustanovenia, práve naopak, podľa ust. § 31a písm. f) zákona č. 162/1995 Z. z. má žalovaný povinnosť konanie o návrhu na vklad prerušiť, ak právo nakladať s nehnuteľnosťou je obmedzené podľa § 425 Trestného poriadku ako v prejednávanej veci.“
 
 ### § 31b — Zastavenie konania o návrhu na vklad
 
