@@ -382,6 +382,14 @@ Lehoty plynú odo dňa doručenia návrhu, ktorého dátum a čas okresný úrad
 
 Príklad: Návrh na vklad na základe kúpnej zmluvy autorizovanej advokátom bol doručený 2. júna. Ak nie je v rozpore s operátom, okresný úrad má rozhodnúť do 20 dní; ak navrhovateľ požiadal o urýchlené konanie a zaplatil poplatok, môže sa rozhodnutie očakávať do 15 dní.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžr/18/2016](https://obcan.justice.sk/content/public/item/5ecef615-39fa-4426-ad24-f718afa3bcca) — 23. 11. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžr-18-2016.md)
+  > „K námietke odvolateľa, že nebola dodržaná lehota, v ktorej bol povinný správny orgán rozhodnúť a pokiaľ by bola dodržaná, neutrpel by navrhovateľ ujmu na svojich právach, odvolací súd poukazuje, že i keď zákon č. 162/1995 Z.z. v § 32 ods. 1 upravuje lehotu, v ktorej sú povinné správne orgány rozhodnúť, jej nedodržanie samo o sebe nemôže byť dôvodom nezákonnosti preskúmavaného rozhodnutia, môže zakladať, za splnenia zákonných podmienok, nárok na náhradu škody, resp. iné nároky, ktoré však pre posúdenie merita preskúmavaného rozhodnutia nie sú relevantné.“
+  >
+  > „I keď správne orgány porušili … tento ich postup, vydanie rozhodnutia správneho orgánu po uplynutí zákonnej 30-dňovej lehoty, nespôsobuje nezákonnosť napadnutého rozhodnutia.“
+  *Poznámka:* Rozhodnutie sa týka všeobecnej 30-dňovej lehoty podľa ods. 1; osobitné kratšie lehoty podľa ďalších viet a odsekov nerieši.
+
 ### § 33 — Spôsobilosť rozhodovať o návrhu na vklad
 
 **Znenie predpisu:**
@@ -404,6 +412,12 @@ Postup overovania spôsobilosti, zloženie komisie, vydanie a odobratie oprávne
 
 Rozhodnutie vydané osobou bez osobitnej odbornej spôsobilosti by bolo vydané v rozpore so zákonom; to zdôrazňuje význam evidencie oprávnení a ich prípadného odobratia podľa § 33a ods. 4.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžr/173/2016](https://obcan.justice.sk/content/public/item/bbdc5d7d-4882-444f-bd6f-dbe902e3c07e) — 25. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžr-173-2016.md)
+  > „Pri posudzovaní zmluvy podľa ustanovenia § 31 ods. 1 správny orgán rieši podobné otázky, ako by riešil súd v spore o určenie neplatnosti zmluvy. Preto je aj opodstatnené, že o návrhu na vklad rozhoduje iba zamestnanec správneho orgánu s vysokoškolským vzdelaním, ktorý má na to osobitnú odbornú spôsobilosť“
+  *Poznámka:* Rozhodnutie cituje staršie znenie § 33 (zamestnanec okresného úradu v sídle kraja s vysokoškolským vzdelaním); platné znenie predpoklady osobitnej odbornej spôsobilosti upravuje podrobnejšie.
+
 ### § 33a
 
 **Znenie predpisu:**
@@ -425,3 +439,10 @@ Odsek 3 upravuje vydanie oprávnenia. Po úspešnej skúške ho na návrh komisi
 Odsek 4 upravuje odobratie oprávnenia. Komisia na návrh katastrálneho inšpektora alebo okresného úradu odporučí predsedovi úradu odobrať oprávnenie zamestnancovi, ktorý obzvlášť hrubým spôsobom porušil predpisy upravujúce práva k nehnuteľnostiam, alebo ktorý úmyselne porušil všeobecne záväzné právne predpisy. Na odobratie sa nevzťahuje správny poriadok – ide o vnútorný služobný akt. Dôvody sú formulované reštriktívne: bežné pochybenie bez úmyslu, ktoré nedosahuje intenzitu obzvlášť hrubého porušenia, na odobratie nepostačuje.
 
 Odsek 5 odkazuje na skúšobný poriadok vydaný predsedom úradu, ktorý upraví podrobnosti o skúške a odobratí oprávnenia. Ide o interný predpis, nie o všeobecne záväzný právny predpis.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžrk/8/2020](https://www.nsud.sk/data/att/b46/505137.5b5fdb.pdf) — 3. 2. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Sžrk-8-2020.md)
+  > „Kasačný súd v súvislosti s posúdením vyššie nastolenej otázky uvádza, že hoci sa na odobratie uvedeného oprávnenia na postup podľa … nevzťahuje správny poriadok (podľa súčasnej právnej úpravy účinnej od 01.10.2018), to znamená, že o odobratí oprávnenia sa nevydáva rozhodnutie s náležitosťami podľa správneho poriadku a zároveň proti odobratiu nie je možné podať odvolanie v zmysle správneho poriadku. V tejto spojitosti je ale potrebné uviesť, že súdnemu prieskumu podliehajú administratívne úkony správnych orgánov, ktorými sú rozhodnutia vydané v správnom konaní, ako aj rozhodnutia vydané mimo správneho konania.“
+- *NS SR* [5Sžk/15/2017](https://www.nsud.sk/data/att/941/524576.f2a21f.pdf) — 30. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžk-15-2017.md)
+  > „Špecifickosť tohto správneho aktu ako opatrenia podliehajúceho súdnemu prieskumu vzhliadol kasačný súd i v tom, že kým za iných okolností je dôvodom výluky zo súdneho prieskumu predovšetkým skutočnosť, že odborná spôsobilosť, je v zásade spojená s vyhodnotením inej než právnej otázky, v danom prípade išlo u sťažovateľa o posúdenie jeho odbornej znalosti právnej úpravy na úseku katastra nehnuteľnosti, resp. dôvodom vedúcim k odňatiu oprávnenia bolo obzvlášť hrubé porušenie právnych predpisov upravujúcich práva k nehnuteľnostiam v zmysle … a teda nešlo o čisto technickú alebo inú otázku, ktorá by nemala akúkoľvek súvislosť s posúdením právnych skutočností.“

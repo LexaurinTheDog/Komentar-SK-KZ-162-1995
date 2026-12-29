@@ -22,6 +22,13 @@ Odsek 3 sa týka zmlúv uzavretých pred 1. januárom 1993, pri ktorých nebol p
 
 Príklad: Zmluva o kúpe záhrady z roku 1990 nebola nikdy registrovaná. Nadobúdateľ ju môže dnes predložiť s návrhom na vklad; okresný úrad postupuje podľa § 28 a nasl., pričom platnosť zmluvy bude spravidla posudzovať podľa predpisov účinných v čase jej uzavretia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/42/2014](https://obcan.justice.sk/content/public/item/bab8796a-4cee-4fb2-bc5a-dda42ff0325f) — 13. 1. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-42-2014.md)
+  > „Hoci v období od roku 1951 až do účinnosti zákona č. 265/1992 Zb. o zápisoch vlastníckych a iných vecných práv k nehnuteľnostiam bolo upustené od hore uvedeného princípu konštitutívnych účinkov zápisov vkladu vlastníckeho práva do katastra nehnuteľností, tak prostredníctvom ustanovenia § 16 ods. 1 citovaného zákona č. 265/1992 Zb. bol tento princíp aj pre zápisy právnych vzťahov, ktoré boli v evidencii nehnuteľností vykonané podľa doterajších predpisov, opätovne oživený.“
+  >
+  > „Preto aj na historické údaje zapísané v katastrálnom operáte … je nutné v zmysle … nazerať ako na hodnoverné (tzn. že sa nevylučujú ich právotvorné účinky), pokiaľ sa nepreukáže opak.“
+
 ### § 79
 
 **Znenie predpisu:**
@@ -153,6 +160,13 @@ Prechodné ustanovenie § 79l sa týka zmien účinných od 1. októbra 2018. Od
 Odsek 2 sa týka geometrických plánov úradne overených do 30. septembra 2018. K zmluve, verejnej listine alebo inej listine o právach k nehnuteľnostiam, ktoré vznikli reálnym rozdelením alebo zlúčením nehnuteľností, k listine o vecnom bremene k časti nehnuteľnosti alebo k zápisu údajov podľa § 46 ods. 2 až 4 a 6 až 8 je potrebné pripojiť aj geometrický plán, ak bol overený do uvedeného dňa. Z ustanovenia a contrario vyplýva, že pri plánoch overených neskôr postačuje uviesť číslo úradného overenia geometrického plánu v návrhu (§ 24 ods. 1 písm. g)), keďže geometrický plán pre potreby katastra overuje aj okresný úrad (§ 67 ods. 5).
 
 Príklad: Kupujúci podáva v roku 2026 návrh na vklad časti pozemku, ktorá bola oddelená geometrickým plánom overeným v roku 2017. K zmluve musí pripojiť aj samotný geometrický plán; keby bol plán overený v roku 2019, postačovalo by v návrhu uviesť číslo jeho úradného overenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/10/2025](https://obcan.justice.sk/content/public/item/112be287-7342-461d-9ffb-38003d9c995a) — 26. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-10-2025.md)
+  > „Na tento trend reflektovala novela katastrálneho zákona účinná od 01. októbra 2018, ktorá prechodným ustanovením výslovne rozlíšila režim „pripájania" geometrického plánu podľa dátumu jeho úradného overenia.“
+  >
+  > „Z citovaného ustanovenia vyplýva, že zákonodarca po 01. októbri 2018 viaže povinnosť pripojiť geometrický plán ako prílohu listiny na prípady, keď bol geometrický plán úradne overený do 30. septembra 2018; naopak, pri geometrických plánoch úradne overených po tomto dátume sa vychádza z toho, že pre účely katastrálneho konania postačuje ich jednoznačná identifikácia v listine (najmä číslom geometrického plánu a číslom úradného overenia), ktorá umožňuje ich dohľadanie a použitie bez potreby fyzického prikladania.“
 
 ### § 80 — Splnomocňovacie ustanovenia
 

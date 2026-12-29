@@ -64,6 +64,11 @@ Neoprávnené overenie alebo overenie plánu, pri ktorom neboli dodržané predp
 
 Príklad: Vlastník chce predať susedovi pás pozemku široký päť metrov. Objedná si geometrický plán u geodeta, ten ho dá overiť oprávnenej osobe a následne okresnému úradu. Až s číslom úradného overenia plánu možno v kúpnej zmluve presne označiť novú parcelu a podať návrh na vklad.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/14/2020](https://www.nsud.sk/data/att/4ff/511430.0fa879.pdf) — 24. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-14-2020.md)
+  > „Tam, kde sa na základe výroku rozsudku mení mapová hranica medzi pozemkami strán sporu, treba vyhotoviť geometrický plán, ktorý má byť potvrdený príslušným orgánom správy katastra, pretože iba tento, ako súčasť vyneseného rozsudku, môže byť podkladom pre vykonanie zmeny v katastri nehnuteľnosti“
+
 ### § 67a — Revízia údajov katastra
 
 **Znenie predpisu:**
@@ -192,6 +197,13 @@ Odsek 4 upravuje zverejňovanie cez prístupové miesto: bezodplatne sa zverejň
 
 Príklad: Kupujúci si pred podpisom zmluvy bezplatne pozrie elektronický list vlastníctva cez prístupové miesto. Na účely právneho úkonu (napr. na zápis do zmluvy či predloženie banke) si však vyžiada výpis podľa § 69, ktorý je verejnou listinou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžik/3/2019](https://obcan.justice.sk/content/public/item/04eba214-97c1-4624-bd4d-f382b29b46f4) — 2. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžik-3-2019.md)
+  > „Najvyšší súd na rozdiel od právneho posúdenia krajského súdu, poukazuje gramatickým, ale aj logickým a ústavnokonformným výkladom na jednoznačný obsah ustanovenia … ktorým je verejnosť katastrálneho operátu a na prelomenie zásady ochrany osobných údajov v zmysle ustanovenia § 9 ods. 2 zákona o slobode informácií.“
+  >
+  > „Obsah katastrálneho operátu je určený najmä ustanovením § 8 zákona č. 162/1995 Z.z., pričom toto ustanovenie výslovne nerieši otázku, či sa pod pojmom vlastník pre účely katastrálneho zákona myslí len aktuálny vlastník, alebo aj vlastník predchádzajúci.“
+
 ### § 69 — Poskytovanie údajov katastra
 
 **Znenie predpisu:**
@@ -237,6 +249,11 @@ Odseky 4 a 5 upravujú poskytovanie rodného čísla: vlastníkovi na jeho žiad
 Odsek 8 umožňuje poskytovať údaje a elektronické služby prostredníctvom právnickej osoby zriadenej úradom; takto poskytnuté údaje majú informatívny charakter. Odsek 9 upravuje súpis nehnuteľností, ku ktorým sa viaže rovnaký právny vzťah k jednej osobe; ak ide o fyzickú osobu, poskytne sa len jej, inej oprávnenej osobe, osobám podľa § 68 ods. 3 druhej vety a osobám splnomocneným osobitným predpisom – chráni sa tým súkromie pred zisťovaním celého majetku osoby. Odseky 11 a 12 upravujú zmluvné poskytovanie údajov vrátane osobných údajov tým, ktorí ich potrebujú na plnenie zákonných úloh alebo úloh vo verejnom záujme, resp. v rozsahu § 68 ods. 4. Podľa odseku 13 sa údaje podľa odsekov 9, 11 a 12 poskytujú za úhradu, s výnimkou osôb oslobodených od správnych poplatkov alebo oprávnených na bezodplatné poskytnutie podľa osobitného predpisu.
 
 Príklad: Exekútor potrebuje zistiť všetky nehnuteľnosti povinného v okrese. Môže požiadať o súpis nehnuteľností podľa odseku 9, ktorý by bežnému veriteľovi poskytnutý nebol.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžik/3/2019](https://obcan.justice.sk/content/public/item/04eba214-97c1-4624-bd4d-f382b29b46f4) — 2. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžik-3-2019.md)
+  > „Okresné úrady sprístupňujú informácie z katastra podľa ust. … ktoré obsahujú okrem iného aj chronológiu zmien vlastníkov predmetnej nehnuteľnosti tak, ako to správne uvádza žalobca. Uvedené tak potvrdzuje skutočnosť, že súčasťou katastrálneho operátu je aj informácia o predchádzajúcom vlastníkovi. Najvyšší súd konštatuje, že verejnosť katastrálneho operátu a prelomenie zásady ochrany osobných údajov v zmysle ustanovenia § 9 ods. 2 zákona o slobode informácií sa jednoznačne vzťahuje nielen na aktuálnych, ale aj predchádzajúcich vlastníkov nehnuteľnosti v rozsahu údajov vyplývajúcich z katastrálneho operátu.“
 
 ### § 70 — Hodnovernosť a záväznosť údajov katastra
 

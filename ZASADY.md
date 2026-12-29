@@ -8,9 +8,14 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [162/1995 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1995/162/)
 
-Vyťažených bolo 22 judikatúrnych téz z 17 miestnych rozhodnutí.
+Vyťažených bolo 33 judikatúrnych téz z 25 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
+
+### [§ 2 — Informačný systém katastra](01-prva-az-tretia-cast-vseobecne-ustanovenia-organy.md)
+
+- *NS SR* [5Sžo/38/2015](judikatura/NS-SR-5Sžo-38-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/6e63c706-b438-46c3-8acb-8c0e6f3acec6)) — 19. 11. 2015, rozsudok, citovaná pasáž
+  > „Na to, aby kataster nehnuteľnosti slúžil jeho základnému účelu uvedenému v … s dôrazom na posilňovanie materiálnej publicity katastra, musia byť skutočnosti o nehnuteľnostiach, vlastníkoch, iných evidovaných osobách a právach k nehnuteľnostiam zodpovedne a pravdivo v katastri zaznamenané a zistené chyby (z minulosti, alebo vzniknuté v súčasnej dobe) spoľahlivo a v súlade so zákonmi odstraňované. Hodnovernosť a záväznosť údajov katastra (tzv. materiálna publicita katastra), vyjadrená v § 70 katastrálneho zákona, nie je absolútna.“
 
 ### [§ 3 — Vymedzenie niektorých pojmov](01-prva-az-tretia-cast-vseobecne-ustanovenia-organy.md)
 
@@ -18,6 +23,13 @@ Vyťažených bolo 22 judikatúrnych téz z 17 miestnych rozhodnutí.
   > „Navyše k prejednávanej veci musí Najvyšší súd dodať, že je nepochybné, že pozemok je vecou, a preto je aj predmetom právnych vzťahov. Ako taký je ho nutné zaradiť medzi individuálne veci, tzn. s nezastupiteľným charakterom. Geometrický plán nepochybne predstavuje v zmysle definičných ustanovení zákona č. 162/1995 Z. z. nástroj na individuálnu konkretizáciu pozemku na zemskom povrchu.“
 - *NS SR* [1Sžr/42/2014](judikatura/NS-SR-1Sžr-42-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/bab8796a-4cee-4fb2-bc5a-dda42ff0325f)) — 13. 1. 2015, rozsudok, citovaná pasáž
   > „Čo je geometrickým určením nehnuteľnosti, to vymedzuje ustanovenie § 3 ods. 4 zák. č. 162/1995 Z.z., pričom predchádzajúci odsek 3 pre umiestnenie nehnuteľnosti v teréne (polohové určenie) s vymedzením jej tvaru (geometrické určenie) využíva parcelu, ako tomu zodpovedajúce zobrazenie pozemku v katastrálnej mape.“
+
+### [§ 3a — Iná oprávnená osoba](01-prva-az-tretia-cast-vseobecne-ustanovenia-organy.md)
+
+- *NSS SR* [5Sžk/25/2020](judikatura/NSS-SR-5Sžk-25-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/5fdf5fb2-e903-41fe-85a2-1e823693f924)) — 17. 2. 2023, rozsudok, citovaná pasáž
+  > „Osoba, ktorá uzatvorila prevodnú zmluvu, na podklade ktorej ešte nebol povolený vklad vlastníckeho práva do katastra nehnuteľností, v zásade nemá ani podstavenie vlastníka a ani osoby oprávnenej z nejakého (iného) práva k nehnuteľnosti.“
+  >
+  > „Podporne možno poukázať aj na znenie … v zmysle ktorých zmluvný nadobúdateľ nehnuteľnosti pred povolením vkladu nie je oprávnený z práva k nehnuteľnosti a nemá postavenie ani vlastníka ani inej oprávnenej osoby. Opačný záver by nakoniec bol aj popretím materiálnej publicity katastra nehnuteľností, ktorá spája hodnovernosť a záväznosť práv k nehnuteľnostiam s ich zápisom do katastra nehnuteľností (§ 70 a § 71 katastrálneho zákona).“
 
 ### [§ 22 — Katastrálne konanie](02-stvrta-cast-katastralne-konanie-vklad.md)
 
@@ -44,6 +56,25 @@ Vyťažených bolo 22 judikatúrnych téz z 17 miestnych rozhodnutí.
 
 - *NS SR* [4Sžrk/6/2019](judikatura/NS-SR-4Sžrk-6-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/a1ea4076-0ae9-46ce-84d0-e973fb455519)) — 2. 6. 2020, rozsudok, citovaná pasáž
   > „Kasačný súd v tejto súvislosti uvádza, že uvedená povinnosť žalovaného nevyplýva zo žiadneho zákonného ustanovenia, práve naopak, podľa ust. § 31a písm. f) zákona č. 162/1995 Z. z. má žalovaný povinnosť konanie o návrhu na vklad prerušiť, ak právo nakladať s nehnuteľnosťou je obmedzené podľa § 425 Trestného poriadku ako v prejednávanej veci.“
+
+### [§ 32](02-stvrta-cast-katastralne-konanie-vklad.md)
+
+- *NS SR* [7Sžr/18/2016](judikatura/NS-SR-7Sžr-18-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/5ecef615-39fa-4426-ad24-f718afa3bcca)) — 23. 11. 2017, rozsudok, citovaná pasáž
+  > „K námietke odvolateľa, že nebola dodržaná lehota, v ktorej bol povinný správny orgán rozhodnúť a pokiaľ by bola dodržaná, neutrpel by navrhovateľ ujmu na svojich právach, odvolací súd poukazuje, že i keď zákon č. 162/1995 Z.z. v § 32 ods. 1 upravuje lehotu, v ktorej sú povinné správne orgány rozhodnúť, jej nedodržanie samo o sebe nemôže byť dôvodom nezákonnosti preskúmavaného rozhodnutia, môže zakladať, za splnenia zákonných podmienok, nárok na náhradu škody, resp. iné nároky, ktoré však pre posúdenie merita preskúmavaného rozhodnutia nie sú relevantné.“
+  >
+  > „I keď správne orgány porušili … tento ich postup, vydanie rozhodnutia správneho orgánu po uplynutí zákonnej 30-dňovej lehoty, nespôsobuje nezákonnosť napadnutého rozhodnutia.“
+
+### [§ 33 — Spôsobilosť rozhodovať o návrhu na vklad](02-stvrta-cast-katastralne-konanie-vklad.md)
+
+- *NS SR* [7Sžr/173/2016](judikatura/NS-SR-7Sžr-173-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/bbdc5d7d-4882-444f-bd6f-dbe902e3c07e)) — 25. 4. 2018, rozsudok, citovaná pasáž
+  > „Pri posudzovaní zmluvy podľa ustanovenia § 31 ods. 1 správny orgán rieši podobné otázky, ako by riešil súd v spore o určenie neplatnosti zmluvy. Preto je aj opodstatnené, že o návrhu na vklad rozhoduje iba zamestnanec správneho orgánu s vysokoškolským vzdelaním, ktorý má na to osobitnú odbornú spôsobilosť“
+
+### [§ 33a](02-stvrta-cast-katastralne-konanie-vklad.md)
+
+- *NS SR* [6Sžrk/8/2020](judikatura/NS-SR-6Sžrk-8-2020.md) ([plný text](https://www.nsud.sk/data/att/b46/505137.5b5fdb.pdf)) — 3. 2. 2021, uznesenie, citovaná pasáž
+  > „Kasačný súd v súvislosti s posúdením vyššie nastolenej otázky uvádza, že hoci sa na odobratie uvedeného oprávnenia na postup podľa … nevzťahuje správny poriadok (podľa súčasnej právnej úpravy účinnej od 01.10.2018), to znamená, že o odobratí oprávnenia sa nevydáva rozhodnutie s náležitosťami podľa správneho poriadku a zároveň proti odobratiu nie je možné podať odvolanie v zmysle správneho poriadku. V tejto spojitosti je ale potrebné uviesť, že súdnemu prieskumu podliehajú administratívne úkony správnych orgánov, ktorými sú rozhodnutia vydané v správnom konaní, ako aj rozhodnutia vydané mimo správneho konania.“
+- *NS SR* [5Sžk/15/2017](judikatura/NS-SR-5Sžk-15-2017.md) ([plný text](https://www.nsud.sk/data/att/941/524576.f2a21f.pdf)) — 30. 5. 2019, uznesenie, citovaná pasáž
+  > „Špecifickosť tohto správneho aktu ako opatrenia podliehajúceho súdnemu prieskumu vzhliadol kasačný súd i v tom, že kým za iných okolností je dôvodom výluky zo súdneho prieskumu predovšetkým skutočnosť, že odborná spôsobilosť, je v zásade spojená s vyhodnotením inej než právnej otázky, v danom prípade išlo u sťažovateľa o posúdenie jeho odbornej znalosti právnej úpravy na úseku katastra nehnuteľnosti, resp. dôvodom vedúcim k odňatiu oprávnenia bolo obzvlášť hrubé porušenie právnych predpisov upravujúcich práva k nehnuteľnostiam v zmysle … a teda nešlo o čisto technickú alebo inú otázku, ktorá by nemala akúkoľvek súvislosť s posúdením právnych skutočností.“
 
 ### [§ 34](03-stvrta-cast-zaznam-poznamka-aktualizacia-obnova.md)
 
@@ -99,6 +130,23 @@ Vyťažených bolo 22 judikatúrnych téz z 17 miestnych rozhodnutí.
   >
   > „Okresný úrad si nemohol sám urobiť úsudok o otázkach oprávnenia nakladania s majetkom. Spor o vlastnícke právo je oprávnený riešiť len súd v civilnom sporovom konaní. Vyhovením návrhu žalobkyne by došlo k zmene vlastníckych oprávnení, čo však nemožno vykonať prostredníctvom konania podľa § 59 zákona č. 162/1995 Z.z.“
 
+### [§ 67 — Geometrický plán](04-piata-az-siedma-cast-geodeticke-prace-verejnost-sankcie.md)
+
+- *NS SR* [4Cdo/14/2020](judikatura/NS-SR-4Cdo-14-2020.md) ([plný text](https://www.nsud.sk/data/att/4ff/511430.0fa879.pdf)) — 24. 6. 2020, rozsudok, citovaná pasáž
+  > „Tam, kde sa na základe výroku rozsudku mení mapová hranica medzi pozemkami strán sporu, treba vyhotoviť geometrický plán, ktorý má byť potvrdený príslušným orgánom správy katastra, pretože iba tento, ako súčasť vyneseného rozsudku, môže byť podkladom pre vykonanie zmeny v katastri nehnuteľnosti“
+
+### [§ 68 — Verejnosť katastrálneho operátu](04-piata-az-siedma-cast-geodeticke-prace-verejnost-sankcie.md)
+
+- *NS SR* [4Sžik/3/2019](judikatura/NS-SR-4Sžik-3-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/04eba214-97c1-4624-bd4d-f382b29b46f4)) — 2. 7. 2020, rozsudok, citovaná pasáž
+  > „Najvyšší súd na rozdiel od právneho posúdenia krajského súdu, poukazuje gramatickým, ale aj logickým a ústavnokonformným výkladom na jednoznačný obsah ustanovenia … ktorým je verejnosť katastrálneho operátu a na prelomenie zásady ochrany osobných údajov v zmysle ustanovenia § 9 ods. 2 zákona o slobode informácií.“
+  >
+  > „Obsah katastrálneho operátu je určený najmä ustanovením § 8 zákona č. 162/1995 Z.z., pričom toto ustanovenie výslovne nerieši otázku, či sa pod pojmom vlastník pre účely katastrálneho zákona myslí len aktuálny vlastník, alebo aj vlastník predchádzajúci.“
+
+### [§ 69 — Poskytovanie údajov katastra](04-piata-az-siedma-cast-geodeticke-prace-verejnost-sankcie.md)
+
+- *NS SR* [4Sžik/3/2019](judikatura/NS-SR-4Sžik-3-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/04eba214-97c1-4624-bd4d-f382b29b46f4)) — 2. 7. 2020, rozsudok, citovaná pasáž
+  > „Okresné úrady sprístupňujú informácie z katastra podľa ust. … ktoré obsahujú okrem iného aj chronológiu zmien vlastníkov predmetnej nehnuteľnosti tak, ako to správne uvádza žalobca. Uvedené tak potvrdzuje skutočnosť, že súčasťou katastrálneho operátu je aj informácia o predchádzajúcom vlastníkovi. Najvyšší súd konštatuje, že verejnosť katastrálneho operátu a prelomenie zásady ochrany osobných údajov v zmysle ustanovenia § 9 ods. 2 zákona o slobode informácií sa jednoznačne vzťahuje nielen na aktuálnych, ale aj predchádzajúcich vlastníkov nehnuteľnosti v rozsahu údajov vyplývajúcich z katastrálneho operátu.“
+
 ### [§ 70 — Hodnovernosť a záväznosť údajov katastra](04-piata-az-siedma-cast-geodeticke-prace-verejnost-sankcie.md)
 
 - *NS SR* [8Cdo/75/2024](judikatura/NS-SR-8Cdo-75-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/73f6af2f-4dba-484c-aa47-5704593d68b4)) — 22. 10. 2025, uznesenie, citovaná pasáž
@@ -112,3 +160,17 @@ Vyťažených bolo 22 judikatúrnych téz z 17 miestnych rozhodnutí.
 
 - *NSS SR* [1Sfk/31/2021](judikatura/NSS-SR-1Sfk-31-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/58745cbd-ebb7-42a3-8054-bf8f3535cd2e)) — 17. 2. 2023, rozsudok, citovaná pasáž
   > „Kto je vlastníkom bytu v zásade vyplýva z katastra nehnuteľností. V zmysle materiálnej publicity katastra nehnuteľností [zásada hodnovernosti a záväznosti upravená v § 70 a 71 zákona č. 162/1995 Z. z. o katastri nehnuteľní a zápise vlastníckych a iných práv k nehnuteľnostiam (katastrálny zákon)] údaje o vlastníckom práve uvedené v katastri nehnuteľností sú hodnoverné a záväzné, ak sa nepreukáže opak. Preto údaj o vlastníckom práve k bytu, zapísaný v katastri nehnuteľností je aj pre orgány verejnej správy záväzný, pokiaľ sa nepreukáže hodnoverných spôsobom inak.“
+
+### [§ 78](05-osma-cast-prechodne-a-zaverecne-ustanovenia.md)
+
+- *NS SR* [1Sžr/42/2014](judikatura/NS-SR-1Sžr-42-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/bab8796a-4cee-4fb2-bc5a-dda42ff0325f)) — 13. 1. 2015, rozsudok, citovaná pasáž
+  > „Hoci v období od roku 1951 až do účinnosti zákona č. 265/1992 Zb. o zápisoch vlastníckych a iných vecných práv k nehnuteľnostiam bolo upustené od hore uvedeného princípu konštitutívnych účinkov zápisov vkladu vlastníckeho práva do katastra nehnuteľností, tak prostredníctvom ustanovenia § 16 ods. 1 citovaného zákona č. 265/1992 Zb. bol tento princíp aj pre zápisy právnych vzťahov, ktoré boli v evidencii nehnuteľností vykonané podľa doterajších predpisov, opätovne oživený.“
+  >
+  > „Preto aj na historické údaje zapísané v katastrálnom operáte … je nutné v zmysle … nazerať ako na hodnoverné (tzn. že sa nevylučujú ich právotvorné účinky), pokiaľ sa nepreukáže opak.“
+
+### [§ 79l — Prechodné ustanovenia k úpravám účinným od 1. októbra 2018](05-osma-cast-prechodne-a-zaverecne-ustanovenia.md)
+
+- *NS SR* [4Cdo/10/2025](judikatura/NS-SR-4Cdo-10-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/112be287-7342-461d-9ffb-38003d9c995a)) — 26. 2. 2026, rozsudok, citovaná pasáž
+  > „Na tento trend reflektovala novela katastrálneho zákona účinná od 01. októbra 2018, ktorá prechodným ustanovením výslovne rozlíšila režim „pripájania" geometrického plánu podľa dátumu jeho úradného overenia.“
+  >
+  > „Z citovaného ustanovenia vyplýva, že zákonodarca po 01. októbri 2018 viaže povinnosť pripojiť geometrický plán ako prílohu listiny na prípady, keď bol geometrický plán úradne overený do 30. septembra 2018; naopak, pri geometrických plánoch úradne overených po tomto dátume sa vychádza z toho, že pre účely katastrálneho konania postačuje ich jednoznačná identifikácia v listine (najmä číslom geometrického plánu a číslom úradného overenia), ktorá umožňuje ich dohľadanie a použitie bez potreby fyzického prikladania.“

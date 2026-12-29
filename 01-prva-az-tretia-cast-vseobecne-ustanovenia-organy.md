@@ -30,6 +30,11 @@ Uvedené účely sa premietajú do obsahu katastra. Na daňové, oceňovacie a p
 
 Ustanovenie samo nezakladá práva ani povinnosti, má však výkladový význam. Pri posudzovaní rozsahu poskytovania údajov (§ 68 a § 69) či rozsahu súčinnosti obcí a štátnych orgánov (§ 20 a § 21) treba prihliadať na to, že kataster nemá slúžiť len evidencii vlastníctva, ale aj širšiemu verejnému záujmu na spoľahlivých údajoch o území.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/38/2015](https://obcan.justice.sk/content/public/item/6e63c706-b438-46c3-8acb-8c0e6f3acec6) — 19. 11. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-38-2015.md)
+  > „Na to, aby kataster nehnuteľnosti slúžil jeho základnému účelu uvedenému v … s dôrazom na posilňovanie materiálnej publicity katastra, musia byť skutočnosti o nehnuteľnostiach, vlastníkoch, iných evidovaných osobách a právach k nehnuteľnostiam zodpovedne a pravdivo v katastri zaznamenané a zistené chyby (z minulosti, alebo vzniknuté v súčasnej dobe) spoľahlivo a v súlade so zákonmi odstraňované. Hodnovernosť a záväznosť údajov katastra (tzv. materiálna publicita katastra), vyjadrená v § 70 katastrálneho zákona, nie je absolútna.“
+
 ### § 3 — Vymedzenie niektorých pojmov
 
 **Znenie predpisu:**
@@ -104,6 +109,13 @@ Ustanovenie § 3a vymedzuje pojem „iná oprávnená osoba“, ktorý zákon d�
 Vymedzenie nadväzuje na katalóg práv v § 1 ods. 1; nájomcom sa teda rozumie nájomca pozemku s nájmom v trvaní najmenej päť rokov, oprávneným z predkupného práva len oprávnený z predkupného práva s vecnoprávnymi účinkami. Postavenie inej oprávnenej osoby má praktické dôsledky: tieto osoby sú zapísané v liste vlastníctva (v časti B alebo C podľa povahy práva, § 8 ods. 1 písm. b) bod 2), majú povinnosti súčinnosti podľa § 19 a môžu byť účastníkmi katastrálneho konania.
 
 Osobitné postavenie Slovenského pozemkového fondu a správcu lesného pozemku je obmedzené účelom – len pri nakladaní s pozemkami nezistených vlastníkov. Mimo tohto rámca nie sú „inou oprávnenou osobou“ v zmysle § 3a.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sžk/25/2020](https://obcan.justice.sk/content/public/item/5fdf5fb2-e903-41fe-85a2-1e823693f924) — 17. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-25-2020.md)
+  > „Osoba, ktorá uzatvorila prevodnú zmluvu, na podklade ktorej ešte nebol povolený vklad vlastníckeho práva do katastra nehnuteľností, v zásade nemá ani podstavenie vlastníka a ani osoby oprávnenej z nejakého (iného) práva k nehnuteľnosti.“
+  >
+  > „Podporne možno poukázať aj na znenie … v zmysle ktorých zmluvný nadobúdateľ nehnuteľnosti pred povolením vkladu nie je oprávnený z práva k nehnuteľnosti a nemá postavenie ani vlastníka ani inej oprávnenej osoby. Opačný záver by nakoniec bol aj popretím materiálnej publicity katastra nehnuteľností, ktorá spája hodnovernosť a záväznosť práv k nehnuteľnostiam s ich zápisom do katastra nehnuteľností (§ 70 a § 71 katastrálneho zákona).“
 
 #### Zápis práv k nehnuteľnostiam
 
