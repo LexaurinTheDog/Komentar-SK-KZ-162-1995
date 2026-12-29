@@ -427,6 +427,13 @@ Odsek 2 vymedzuje subjekty, ktoré inšpekcii podliehajú: fyzické a právnick�
 
 Podľa odseku 3 vykonávajú inšpekciu v mene úradu poverení katastrálni inšpektori. Ich pôsobnosť a oprávnenia upravujú § 14 a § 15. Porušenie povinností zistené pri inšpekcii môže viesť k uloženiu opatrení (§ 14 ods. 1 písm. c) a d)) alebo k sankčnému konaniu podľa siedmej časti zákona (§ 74 až § 77).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžz/5/2012](https://obcan.justice.sk/content/public/item/c3e2f49a-3f17-4335-8f17-67990b63cace) — 4. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžz-5-2012.md)
+  > „Výkon katastrálnej inšpekcie bol procesným postupom žalovaného úradu podľa § 13 ods. 2 zákona č. 162/1995 Z. z. katastrálny zákon v znení neskorších predpisov, ktorý prostredníctvom katastrálneho inšpektora na podnet žalobcu vykonával kontrolu správnosti autorizačného overenia geometrického plánu“
+  >
+  > „Samostatnú povahu nezákonného zásahu má však i nesprístupnenie spisového materiálu z katastrálnej inšpekcie vlastníkovi nehnuteľnosti.“
+
 ### § 14 — Pôsobnosť katastrálnej inšpekcie
 
 **Znenie predpisu:**
@@ -584,3 +591,8 @@ Táto povinnosť je dôležitá najmä pre zápisy záznamom (§ 34 a nasl.), pr
 Odsek 2 upravuje elektronickú súčinnosť správcu informačného systému územného plánovania a výstavby. Ten zasiela okresnému úradu informáciu o vydaní kolaudačného osvedčenia a overení dokumentácie skutočného zhotovenia stavby a sprístupňuje údaje z tohto systému na účely katastrálneho konania, vedenia katastra a aktualizácie operátu. Ide o prepojenie stavebnej a katastrálnej agendy, ktoré uľahčuje evidovanie stavieb (§ 6 ods. 1 písm. c)).
 
 Odsek 3 zodpovedá § 20 ods. 1 písm. a): na podnet okresného úradu a v súčinnosti s ním opravia štátne orgány, organizácie či notári chyby v písaní a počítaní a iné zrejmé nesprávnosti vo svojich listinách. Okresný úrad teda sám nemení obsah cudzích listín, ale iniciuje ich opravu u pôvodcu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžp/11/2012](https://www.nsud.sk/data/att/e37/665803.a15d16.pdf) — 23. 8. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžp-11-2012.md)
+  > „Následné dedičské konanie po poručiteľovi bolo ukončené vydaním osvedčenia o dedičstve zo dňa 24.11.2009. Z hľadiska povinnosti súčinnosti notárov a správ katastra v zmysle § 21 ods. 1 zákona č. 162/1995 Z. z. o katastri nehnuteľností a o zápise vlastníckych a iných práv k nehnuteľnostiam (ďalej len „katastrálny zákon“) požaduje zaslanie verejnej listiny vyhotovenej notárom do 30 dní odo dňa jej vyhotovenia. To teda znamená, že najneskôr koncom roka 2009 musela byť na príslušnom liste vlastníctve vyznačená plomba o zmene práva k nehnuteľnosti v súlade s § 44 katastrálneho zákona.“

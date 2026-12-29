@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [162/1995 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1995/162/)
 
-Vyťažených bolo 33 judikatúrnych téz z 25 miestnych rozhodnutí.
+Vyťažených bolo 35 judikatúrnych téz z 27 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -30,6 +30,18 @@ Vyťažených bolo 33 judikatúrnych téz z 25 miestnych rozhodnutí.
   > „Osoba, ktorá uzatvorila prevodnú zmluvu, na podklade ktorej ešte nebol povolený vklad vlastníckeho práva do katastra nehnuteľností, v zásade nemá ani podstavenie vlastníka a ani osoby oprávnenej z nejakého (iného) práva k nehnuteľnosti.“
   >
   > „Podporne možno poukázať aj na znenie … v zmysle ktorých zmluvný nadobúdateľ nehnuteľnosti pred povolením vkladu nie je oprávnený z práva k nehnuteľnosti a nemá postavenie ani vlastníka ani inej oprávnenej osoby. Opačný záver by nakoniec bol aj popretím materiálnej publicity katastra nehnuteľností, ktorá spája hodnovernosť a záväznosť práv k nehnuteľnostiam s ich zápisom do katastra nehnuteľností (§ 70 a § 71 katastrálneho zákona).“
+
+### [§ 13 — Katastrálna inšpekcia](01-prva-az-tretia-cast-vseobecne-ustanovenia-organy.md)
+
+- *NS SR* [3Sžz/5/2012](judikatura/NS-SR-3Sžz-5-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/c3e2f49a-3f17-4335-8f17-67990b63cace)) — 4. 12. 2012, rozsudok, citovaná pasáž
+  > „Výkon katastrálnej inšpekcie bol procesným postupom žalovaného úradu podľa § 13 ods. 2 zákona č. 162/1995 Z. z. katastrálny zákon v znení neskorších predpisov, ktorý prostredníctvom katastrálneho inšpektora na podnet žalobcu vykonával kontrolu správnosti autorizačného overenia geometrického plánu“
+  >
+  > „Samostatnú povahu nezákonného zásahu má však i nesprístupnenie spisového materiálu z katastrálnej inšpekcie vlastníkovi nehnuteľnosti.“
+
+### [§ 21 — Súčinnosť so štátnymi orgánmi a notármi](01-prva-az-tretia-cast-vseobecne-ustanovenia-organy.md)
+
+- *NS SR* [5Sžp/11/2012](judikatura/NS-SR-5Sžp-11-2012.md) ([plný text](https://www.nsud.sk/data/att/e37/665803.a15d16.pdf)) — 23. 8. 2012, uznesenie, citovaná pasáž
+  > „Následné dedičské konanie po poručiteľovi bolo ukončené vydaním osvedčenia o dedičstve zo dňa 24.11.2009. Z hľadiska povinnosti súčinnosti notárov a správ katastra v zmysle § 21 ods. 1 zákona č. 162/1995 Z. z. o katastri nehnuteľností a o zápise vlastníckych a iných práv k nehnuteľnostiam (ďalej len „katastrálny zákon“) požaduje zaslanie verejnej listiny vyhotovenej notárom do 30 dní odo dňa jej vyhotovenia. To teda znamená, že najneskôr koncom roka 2009 musela byť na príslušnom liste vlastníctve vyznačená plomba o zmene práva k nehnuteľnosti v súlade s § 44 katastrálneho zákona.“
 
 ### [§ 22 — Katastrálne konanie](02-stvrta-cast-katastralne-konanie-vklad.md)
 
