@@ -39,6 +39,10 @@ Príklad: Ak súd rozhodne o zriadení vecného bremena práva prechodu cez suse
 - *NS SR* [1Sžr/102/2012](https://obcan.justice.sk/content/public/item/bec07fc5-a04b-485b-ae12-65e1e8a90939) — 16. 7. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-102-2012.md)
   > „V súvislosti s uvedeným Najvyšší súd dáva do pozornosti, že postup katastrálneho orgánu spočívajúcom vo vykonaní záznamu podľa § 34 zák. č. 162/1995 Z.z. viaže zákonodarca na splnenie striktných podmienok, pričom opúšťa vkladovú kombináciu založenú na dvoch fázach nadobúdania, t.j. titulus aquirendi a modus aquirendi.“
 
+**Význam rozsudku o neplatnosti pre kataster.** Súd spojil naliehavý právny záujem na určení neplatnosti s dvoma okolnosťami. Na základe úkonu sa uskutočnil zápis a rozsudok o neplatnosti umožňoval vyznačiť predchádzajúci stav podľa ods. 2. Záujem na určení neexistencie záložného práva tým nevylúčil, keďže neistotu vyvolávali aj kroky smerujúce k výkonu záložného práva a konkurz (bod 16).
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 6. 2018, [6Cdo/137/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136964), ECLI:SK:NSSR:2018:1104899626.1.*
+
 ### § 35
 
 **Znenie predpisu:**
@@ -252,6 +256,10 @@ Príklad: Kúpna zmluva o byte neuvádza číslo vchodu ani podiel na pozemku po
 
 - *NS SR* [3Sžr/35/2016](https://obcan.justice.sk/content/public/item/d353172b-7032-4fb6-a626-dcfb978d2d51) — 21. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžr-35-2016.md)
   > „Okresný úrad má právomoc skúmať predložené verejné listiny alebo iné listiny, na základe ktorých už vzniklo, zmenilo sa alebo zaniklo právo k nehnuteľnosti len z formálneho hľadiska, t.j. len ak ide o chyby v písaní, počítaní a iné zrejmé nesprávnosti a z hľadiska náležitosti podľa § 42 zákona č. 162/1995 Z.z. … Ak listina predložená na vykonanie záznamu nevychádza z údajov katastra, nemožno ju v záujme zachovania materiálnej publicity katastra a ochrany zapísaného vlastníka do katastra zapísať.“
+
+**Osvedčenie podpisu v časovej súvislosti so zákazom nakladania.** Pri hodnotení postupu prevodcu okresný súd rozlíšil uznanie podpisu za vlastný pred notárom 30. júla 2009 a podanie návrhu na vklad nasledujúci deň. Prvý úkon spájal so splnením požiadavky odseku 3. V ten istý deň prevodca prevzal aj upovedomenie o začatí exekúcie. Pri posúdení platnosti zmluvy súd osobitne skúmal účel prevodu.
+
+*Okresný súd Nitra, rozsudok zo dňa 15. 6. 2015, [23Cbi/26/2014](https://obcan.justice.sk/content/public/item/1ab0f3b9-fd9b-49d9-be80-398d2d7e9436), ECLI:SK:OSNR:2015:4114215636.5.*
 
 ### § 43 — Lehoty na vykonanie zápisu
 
@@ -518,6 +526,18 @@ Príklad: Na liste vlastníctva je zapísaný spoluvlastnícky podiel 1/3, hoci 
   >
   > „Okresný úrad si nemohol sám urobiť úsudok o otázkach oprávnenia nakladania s majetkom. Spor o vlastnícke právo je oprávnený riešiť len súd v civilnom sporovom konaní. Vyhovením návrhu žalobkyne by došlo k zmene vlastníckych oprávnení, čo však nemožno vykonať prostredníctvom konania podľa § 59 zákona č. 162/1995 Z.z.“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 59; v aktuálnom znení sú prípady opravy chyby vymedzené v § 59 ods. 2 a rozhodovanie o oprave v § 59a.
+
+**Zmenený záver krajského súdu.** Krajský súd vytkol správnym orgánom, že sa dostatočne nezaoberali väzbou záložného práva na zabezpečený záväzok a námietkami jeho zániku. Prvým výrokom zrušil obe rozhodnutia o oprave chyby a vec vrátil. Tento výrok Najvyšší súd zmenil a žalobu zamietol. Samostatné konanie o požiadavke priamo uložiť výmaz krajský súd zastavil.
+
+*Krajský súd v Trnave, rozsudok zo dňa 18. 12. 2014, [TT-14S/141/2013](https://obcan.justice.sk/content/public/item/e3e5f3f5-a765-4968-b960-ef943115c71a), ECLI:SK:KSTT:2014:2013200780.3.*
+
+**Čo museli preukázať záložcovia podľa vtedajšieho odseku 2.** Kvitancie z právoplatne zastaveného vkladového konania nepreukazovali úplné zaplatenie pohľadávky ani iný spôsob zániku záložného práva. Žalobcovia tak neuniesli dôkazné bremeno. Najvyšší súd odmietol požiadavku, aby správa katastra v konaní o oprave chyby vyhodnocovala obsah žalôb v ďalších sporoch a sama rozhodla, či záložné právo trvá.
+
+*Najvyšší súd SR, rozsudok zo dňa 20. 9. 2017, [3Sžo/108/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143811), ECLI:SK:NSSR:2017:2013200780.1.*
+
+**Identifikácia zmeneného rozsudku.** Najvyšší súd v prvých dvoch výrokoch svojho rozsudku opravil číslo rozhodnutia krajského súdu na 14S/141/2013-84. Zmenou prvého výroku žalobu zamietol. Druhý výrok krajského súdu zostal nedotknutý. Opravné uznesenie nemenilo výsledok sporu.
+
+*Najvyšší súd SR, opravné uznesenie zo dňa 16. 1. 2018, [3Sžo/108/2015](https://obcan.justice.sk/content/public/item/a3b078f2-8a66-4749-8095-6c8398530a12), ECLI:SK:NSSR:2018:2013200780.2.*
 
 ### § 59a
 
