@@ -177,6 +177,10 @@ Odsek 6 zakotvuje právo každého nahliadnuť do evidencie doručených návrho
 
 Príklad: Kúpna zmluva o pozemku je podpísaná 1. marca, návrh na vklad doručený 5. marca a vklad povolený 20. marca. Kupujúci sa stáva vlastníkom 20. marca; do tej doby je vlastníkom predávajúci. Ak by však išlo o prevod bytu do vlastníctva nájomcu podľa zákona č. 182/1993 Z. z., kupujúci by bol vlastníkom už od 5. marca.
 
+**Kvitancie priložené k neúspešnému návrhu na vklad.** Veriteľ predložil kvitancie na výzvu správy katastra v konaní o prevode vlastníctva pri výkone záložného práva. Vklad nepovolili a konanie sa právoplatne zastavilo. Najvyšší súd preto neprijal výklad, že tieto prílohy samy preukazujú zánik záložného práva. Posudzoval ich v súvislosti s účelom prevodu, ktorý sa neuskutočnil.
+
+*Najvyšší súd SR, rozsudok zo dňa 20. 9. 2017, [3Sžo/108/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143811), ECLI:SK:NSSR:2017:2013200780.1.*
+
 ### § 29
 
 **Znenie predpisu:**
@@ -235,6 +239,10 @@ Príklad: Zmluva obsahuje kúpu domu a zriadenie vecného bremena doživotného 
   > „V súvislosti s uvedeným Najvyšší súd konštatuje, že zastupovanie na základe plnomocenstva je v katastrálnom konaní o vklade práva k nehnuteľnosti v zmysle § 22 ods. 1 v spojení s § 30 ods. 5 písm. d) zák. č. 162/1995 Z.z. nielen bežné, ale stále žiaduce (a to z rôznych dôvodov), a preto ho nemožno z titulu iba domnelého konfliktu medzi splnomocniteľom a splnomocnencom vylúčiť, hoci by ich kontradiktórne postavenie zmluvných strán takýto záver mohlo naznačovať. Je preto vždy za situácie, kedy vo vkladovom konaní je jedna zmluvná strana splnomocnená na zastupovanie strany druhej, od správy katastra logicky očakávané, aby vyhodnotila, či zistený stav, resp. konanie splnomocnenca nezakladá v zmysle § 22 ods. 2 Občianskeho zákonníka skutočný rozpor so záujmami splnomocniteľa, za účelom predchádzania zneužitia tohto inštitútu splnomocnencom“
   *Poznámka:* Rozhodnutie odkazuje na § 30 ods. 5 písm. d) v znení účinnom v čase rozhodovania; v aktuálnom znení sú prílohy návrhu na vklad upravené v § 30 ods. 4.
 
+**Účastníctvo v opise skutku v trestnej veci.** Podľa prvostupňového rozsudku mal pracovník katastra pri rozhodovaní o vklade v marci 2012 konať aj s osobou zapísanou ako vlastníčka bytu. Tento rozsudok odvolací súd v celom rozsahu zrušil a obvineného oslobodil. Najvyšší súd riešil následok pochybenia pre splnenie dôležitej úlohy podľa § 327 Trestného zákona. Samostatný výklad okruhu účastníkov vkladového konania nepodal.
+
+*NS SR, uznesenie zo dňa 27. 2. 2019, [6Tdo/34/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132328), ECLI:SK:NSSR:2019:8714010538.1.*
+
 ### § 31
 
 **Znenie predpisu:**
@@ -292,6 +300,10 @@ Príklad: Ak zmluvu za predávajúceho podpíše osoba bez plnomocenstva, okresn
   >
   > „Keďže zároveň správny orgán rozhoduje o návrhu na vklad podľa skutkového a právneho stavu ku dňu vydania rozhodnutia o tomto návrhu, potom tak samotná kúpna zmluva musí byť v súlade s katastrálnym operátom ako aj existencia oprávnenia fyzickej osoby alebo právnickej osoby nakladať s nehnuteľnosťou musia byť dané k okamihu rozhodovania orgánu katastra o konkrétnom návrhu na vklad.“
   *Poznámka:* Pri zmluve vo forme notárskej zápisnice alebo autorizovanej advokátom je rozsah preskúmania obmedzený podľa § 31 ods. 2.
+
+**Nesúlad návrhu s katastrálnym operátom.** V trestnej veci týkajúcej sa povolenia vkladu v roku 2012 sa pracovníkovi vytýkalo, že návrh nezamietol napriek nesúladu s údajmi o vlastníčke bytu. Najvyšší súd rozlíšil pochybenie pri právnom posúdení a jeho trestnoprávny následok. Pri závere, že nedošlo k zmareniu ani podstatnému sťaženiu splnenia dôležitej úlohy, prihliadol na možnosť občianskoprávnej nápravy.
+
+*NS SR, uznesenie zo dňa 27. 2. 2019, [6Tdo/34/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132328), ECLI:SK:NSSR:2019:8714010538.1.*
 
 ### § 31a — Prerušenie konania o návrhu na vklad
 

@@ -18,6 +18,10 @@ Odsek 2 vyjadruje územný princíp organizácie katastra: kataster nie je jedno
 
 Príklad: Nájomná zmluva k poľnohospodárskemu pozemku uzavretá na tri roky sa do katastra nezapisuje; ak by bola uzavretá na desať rokov, nájomné právo spĺňa podmienku § 1 ods. 1 a stáva sa „právom k nehnuteľnosti“ v zmysle zákona.
 
+**Sporná ťarcha a hranice opravy.** Najvyšší súd vychádzal z toho, že záložné právo k nehnuteľnosti je vecným právom. Žalobcovia žiadali opravu údajov, ale jej výsledkom mal byť výmaz záložného práva, ktorého zánik veriteľ spochybňoval. O existencii takého práva nemohla správa katastra rozhodnúť v konaní o oprave chyby.
+
+*Najvyšší súd SR, rozsudok zo dňa 20. 9. 2017, [3Sžo/108/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143811), ECLI:SK:NSSR:2017:2013200780.1.*
+
 ### § 2 — Informačný systém katastra
 
 **Znenie predpisu:**

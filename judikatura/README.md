@@ -17,7 +17,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 27 rozhodnutí,
 | NS SR | [3Sžr/35/2016](NS-SR-3Sžr-35-2016.md) | 21. 6. 2017 | rozsudok | § 59; § 42 | [NS-SR-3Sžr-35-2016.md](NS-SR-3Sžr-35-2016.md) |
 | NS SR | [3Sžz/5/2012](NS-SR-3Sžz-5-2012.md) | 4. 12. 2012 | rozsudok | § 13 | [NS-SR-3Sžz-5-2012.md](NS-SR-3Sžz-5-2012.md) |
 | NS SR | [4Cdo/10/2025](NS-SR-4Cdo-10-2025.md) | 26. 2. 2026 | rozsudok | § 79l | [NS-SR-4Cdo-10-2025.md](NS-SR-4Cdo-10-2025.md) |
-| NS SR | [4Cdo/14/2020](NS-SR-4Cdo-14-2020.md) | 24. 6. 2020 | rozsudok | § 67 | [NS-SR-4Cdo-14-2020.md](NS-SR-4Cdo-14-2020.md) |
+| NS SR | [4Cdo/14/2020](NS-SR-4Cdo-14-2020.md) | 24. 6. 2020 | uznesenie | § 67 | [NS-SR-4Cdo-14-2020.md](NS-SR-4Cdo-14-2020.md) |
 | NS SR | [4Cdo/86/2023](NS-SR-4Cdo-86-2023.md) | 26. 6. 2024 | uznesenie | § 70 | [NS-SR-4Cdo-86-2023.md](NS-SR-4Cdo-86-2023.md) |
 | NS SR | [4Sžik/3/2019](NS-SR-4Sžik-3-2019.md) | 2. 7. 2020 | rozsudok | § 68; § 69 | [NS-SR-4Sžik-3-2019.md](NS-SR-4Sžik-3-2019.md) |
 | NS SR | [4Sžrk/6/2019](NS-SR-4Sžrk-6-2019.md) | 2. 6. 2020 | rozsudok | § 31a; § 41 | [NS-SR-4Sžrk-6-2019.md](NS-SR-4Sžrk-6-2019.md) |

@@ -66,7 +66,7 @@ Príklad: Vlastník chce predať susedovi pás pozemku široký päť metrov. Ob
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [4Cdo/14/2020](https://www.nsud.sk/data/att/4ff/511430.0fa879.pdf) — 24. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-14-2020.md)
+- *NS SR* [4Cdo/14/2020](https://www.nsud.sk/data/att/4ff/511430.0fa879.pdf) — 24. 6. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-14-2020.md)
   > „Tam, kde sa na základe výroku rozsudku mení mapová hranica medzi pozemkami strán sporu, treba vyhotoviť geometrický plán, ktorý má byť potvrdený príslušným orgánom správy katastra, pretože iba tento, ako súčasť vyneseného rozsudku, môže byť podkladom pre vykonanie zmeny v katastri nehnuteľnosti“
 
 ### § 67a — Revízia údajov katastra
@@ -280,6 +280,14 @@ Pre prax z toho vyplýva, že zápis v katastri chráni toho, kto sa naň odvol�
 - *NS SR* [4Cdo/86/2023](https://obcan.justice.sk/content/public/item/a27e0448-b599-4606-bcbc-cba0dc73a962) — 26. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-86-2023.md)
   > „Veľký senát napokon dospel k záveru, že dobrá viera nadobúdateľa nehnuteľnosti v správnosť zapísaného údaja v katastri nehnuteľností o jej (predchádzajúcom) vlastníkovi nepostačuje pre záver súdu o tom, že mohol nadobudnúť vlastnícke právo (a pre poskytnutie ochrany tomuto právu), ak sa preukáže, že táto zapísaná osoba v skutočnosti v čase uzavretia kúpnej zmluvy nebola vlastníkom prevádzanej nehnuteľnosti, napríklad z dôvodu, že predchádzajúca zmluva o prevode nehnuteľnosti predstavovala absolútne neplatný právny úkon.“
   *Poznámka:* Ide o zhrnutie záverov veľkého senátu NS SR (R 56/2021).
+
+**Hodnovernosť zápisu pri zámene súpisného čísla.** Minister spravodlivosti sa v trestnej veci dovolával záväznosti zápisu v prospech poškodenej. Najvyšší súd poukázal na vyvrátiteľnú domnienku a na oznámenie úradu geodézie z 24. augusta 2010. Chyba v označení nehnuteľnosti sa prenášala do ďalších zápisov. Súd považoval vlastníctvo za sporné a úmyselný zásah do práva iného za nepreukázaný. **Civilné konanie.** Rozsudok Okresného súdu Zvolen z 1. februára 2012, ktorý trestný súd uvádzal ako neprávoplatný, potvrdil Krajský súd v Banskej Bystrici v ten istý deň, keď rozhodol najvyšší súd (15Co/122/2012, 27. marca 2013). Podľa uznesenia Okresného súdu Zvolen o trovách z 23. júla 2013, sp. zn. 8C/6/2008, rozsudok nadobudol právoplatnosť 15. mája 2013.
+
+*NS SR, uznesenie zo dňa 27. 3. 2013, [3 Tdo 80/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=27422).*
+
+**Spor o vlastníctvo založených stavieb.** Popierajúci veriteľ tvrdil, že stavby patrili jemu. Krajský súd vychádzal zo zápisu v prospech úpadcu v čase zriadenia daňového záložného práva. Poukázal aj na absenciu súdneho rozhodnutia určujúceho vlastníctvo popierajúceho veriteľa a v tomto spore nepovažoval opak údajov katastra za preukázaný (body 26 až 30).
+
+*Krajský súd v Prešove, rozsudok zo dňa 19. 12. 2019, [6S/45/2014](https://obcan.justice.sk/content/public/item/89cc2591-303d-4bb3-90f7-c41b39be0ee5), ECLI:SK:KSPO:2019:8014200698.8.*
 
 ### § 71 — Používanie záväzných údajov katastra
 

@@ -144,7 +144,7 @@ Vyťažených bolo 35 judikatúrnych téz z 27 miestnych rozhodnutí.
 
 ### [§ 67 — Geometrický plán](04-piata-az-siedma-cast-geodeticke-prace-verejnost-sankcie.md)
 
-- *NS SR* [4Cdo/14/2020](judikatura/NS-SR-4Cdo-14-2020.md) ([plný text](https://www.nsud.sk/data/att/4ff/511430.0fa879.pdf)) — 24. 6. 2020, rozsudok, citovaná pasáž
+- *NS SR* [4Cdo/14/2020](judikatura/NS-SR-4Cdo-14-2020.md) ([plný text](https://www.nsud.sk/data/att/4ff/511430.0fa879.pdf)) — 24. 6. 2020, uznesenie, citovaná pasáž
   > „Tam, kde sa na základe výroku rozsudku mení mapová hranica medzi pozemkami strán sporu, treba vyhotoviť geometrický plán, ktorý má byť potvrdený príslušným orgánom správy katastra, pretože iba tento, ako súčasť vyneseného rozsudku, môže byť podkladom pre vykonanie zmeny v katastri nehnuteľnosti“
 
 ### [§ 68 — Verejnosť katastrálneho operátu](04-piata-az-siedma-cast-geodeticke-prace-verejnost-sankcie.md)
